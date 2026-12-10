@@ -96,3 +96,14 @@ footer.site a { color: var(--sub); margin-right: 16px; }
   .shots img:nth-child(3) { display: none; }
   .shots img { width: 46%; }
 }
+
+.why { background: var(--bg-deep); border-radius: 24px; padding: 26px 26px 10px; margin: 0 0 28px; }
+.why h2 { font-size: 28px; margin: 0 0 12px; }
+.why ul { list-style: none; padding: 0; margin: 0; }
+.why li { position: relative; padding: 0 0 14px 30px; color: var(--sub); font-size: 16px; }
+.why li strong { color: var(--ink); }
+.why li::before {
+  content: ""; position: absolute; left: 2px; top: 6px; width: 16px; height: 16px; border-radius: 50%;
+  background: var(--sage) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.3l2.2 2.2 4.8-5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat;
+}
+@media (max-width: 520px) { .why { padding: 20px 18px 6px; } }
