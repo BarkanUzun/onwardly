@@ -19,8 +19,8 @@
     <section class="hero">
       <h1>Your shot week, handled.</h1>
       <p>Onwardly is a calm companion for weekly GLP-1 injections. It reminds you on shot day, rotates your injection sites, and shows how you're really doing.</p>
-      <a class="cta" id="get-app" href="support.html">Coming soon to the App Store</a>
-      <span class="cta-note" id="get-app-note">Free to log shots and get reminders. Pro is free for 7 days.</span>
+      <a class="cta" href="https://apps.apple.com/app/id6845246930">Get it on the App Store</a>
+      <span class="cta-note">Free for iPhone, outside the EU. Pro is free for 7 days.</span>
     </section>
 
     <div class="shots">
@@ -83,16 +83,5 @@
       <p>© 2026 Unclouded. Medication names belong to their owners; Onwardly isn't affiliated with any drug maker.</p>
     </footer>
   </div>
-  <script>
-    // Switches the button to the App Store once Apple lists the app, so nothing needs redeploying on launch day.
-    function onwardlyLookup(data) {
-      if (!data || !data.resultCount) return;
-      var a = document.getElementById('get-app');
-      a.href = 'https://apps.apple.com/app/id6845246930';
-      a.textContent = 'Get it on the App Store';
-      document.getElementById('get-app-note').textContent = 'Free for iPhone, outside the EU. Pro is free for 7 days.';
-    }
-  </script>
-  <script src="https://itunes.apple.com/lookup?id=6845246930&country=us&callback=onwardlyLookup" async></script>
 </body>
 </html>
